@@ -6,7 +6,7 @@ import * as Icons from "lucide-react";
 export default function HeroSection() {
     return (
         <div
-            className="min-h-screen py-8 pb-12 px-24 h-full flex flex-col justify-between bg-cover bg-center"
+            className="min-h-dvh py-8 pb-12 px-24 h-full flex flex-col justify-between bg-cover bg-center"
             style={{ backgroundImage: `url(${heroBg})` }}
             >
             < Header/>
