@@ -1,0 +1,39 @@
+:root {
+    --primary: #f3931e;
+    --secondary: #513e2d;
+    --header-border: #302824;
+    --contrast: #f5d8bd;
+    --white: #ffffffb2;
+    --dark: #120f0d;
+
+    --rounded-sm: 2px;
+    --rounded-md: 4px;
+
+    --body-padding: 32px;
+}
+
+@import "tailwindcss";
+
+@font-face {
+    font-family: "Inter";
+    src: url("./assets/fonts/") format("truetype");
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("./assets/fonts/Inter-Regular-Italic.ttf") format("truetype");
+    font-style: italic;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: var(--dark);
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    padding: var(--body-padding);
+}
