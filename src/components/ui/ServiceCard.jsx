@@ -9,7 +9,7 @@ export default function ServiceCard({ title, description, imgSource, price = nul
 
             <div className="flex flex-col h-32 overflow-hidden">
                 <h3 className="text-white text-xl font-medium line-clamp-1">{title}</h3>
-                <p className="text-white text-lg line-clamp-3">{description}</p>
+                <p className="text-[#ffffff7e] text-lg line-clamp-3">{description}</p>
             </div>
 
             <div className="flex flex-row justify-between items-center">
