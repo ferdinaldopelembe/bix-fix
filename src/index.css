@@ -1,6 +1,6 @@
 :root {
     --primary: #f3931e;
-    --secondary: #513e2d;
+    --secondary: #36332f;
     --header-border: #302824;
     --contrast: #f5d8bd;
     --white: #ffffffb2;
@@ -25,7 +25,7 @@
     font-style: italic;
 }
 
-* {
+*, html, body {
     box-sizing: border-box;
 }
 
@@ -35,5 +35,5 @@ body {
     height: 100dvh;
     display: flex;
     flex-direction: column;
-    padding: var(--body-padding);
+    /* padding: var(--body-padding); */
 }
